@@ -1,16 +1,42 @@
-## Hi there 👋
+# Muhammad Saad 🚀
 
-<!--
-**muhammad-saad2/muhammad-saad2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build to understand.
 
-Here are some ideas to get you started:
+Data Science student focused on strong programming fundamentals and long-term product building.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔍 What I’m Working On
+
+- Deep understanding of C++
+- Memory management & pointers
+- Writing modular and structured code
+- Strengthening algorithmic thinking
+
+---
+
+## 🎯 Long-Term Vision
+
+I aim to build scalable products and eventually launch a startup.  
+Every project I build is a step toward that goal.
+
+---
+
+## 🧠 Areas of Interest
+
+- System-level programming
+- Performance optimization
+- Problem-solving
+- Data-driven decision making
+
+---
+
+## 📊 Growth Mindset
+
+Learning daily.  
+Improving consistency.  
+Building real skills.
+
+---
+
+"Small daily improvements lead to massive long-term results."
